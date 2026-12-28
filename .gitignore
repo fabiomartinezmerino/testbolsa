@@ -1,0 +1,31 @@
+# Entornos y cachés de Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.env
+**/*.env
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+*-credentials.json
+*service-account*.json
+
+# Estado local de Google ADK y secretos de Streamlit
+.adk/
+**/.adk/
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
